@@ -22536,7 +22536,7 @@ const posts = [
 },
 
     {
-        id: "primordial-vigor-x",
+        id: 294,
         title: "Primordial Vigor X: Reclaiming Your Daily Drive Without the Crash",
         date: "September 30, 2024",
         category: "Men's Health",
@@ -22573,7 +22573,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "senflo-gummies",
+        id: 295,
         title: "SenFlo Gummies: Gentle Digestive Support in a Chew",
         date: "September 30, 2024",
         category: "Digestive Health",
@@ -22610,22 +22610,22 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "weight-loss-2-0",
+        id: 296,
         title: "Weight Loss 2.0: A Software Approach to Fat Loss",
         date: "September 30, 2024",
         category: "Weight Management",
         readTime: "7 min read",
-        image: "https://cdn.pixabay.com/photo/2018/04/03/22/30/supplements-3288058_1280.jpg",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGP7x-UDyPE0VNWSC1mWhN6OfCYO5GjnSb7oyNZGeIA&s=10",
         excerpt: "Not a pill—a digital member's area with video courses built around mitochondrial function and personalized plans.",
         content: `
-            <div class="post-featured-image" style="height:300px;background-image:url('https://www.digistore24-app.com/pb/img/merchant_1721350/image/product/IPLPTU0A.jpg');background-size:cover;background-position:center;border-radius:12px;"></div>
+            <div class="post-featured-image" style="height:300px;background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGP7x-UDyPE0VNWSC1mWhN6OfCYO5GjnSb7oyNZGeIA&s=10');background-size:cover;background-position:center;border-radius:12px;"></div>
             
             <p><em>Disclosure: This post contains affiliate links. If you purchase through them, we may earn a commission at no extra cost to you.</em></p>
             
             <p>The weight loss market is flooded with pills and potions, but Weight Loss 2.0 takes a different route. It is not a supplement—it is a digital software program with a member's area and video courses.</p>
             
             <div class="affiliate-recommendation">
-                <img src="https://www.digistore24-app.com/pb/img/merchant_1721350/image/product/IPLPTU0A.jpg" alt="Weight Loss 2.0 program" style="width:80px;height:80px;border-radius:10px;float:left;margin-right:1rem;object-fit:cover;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGP7x-UDyPE0VNWSC1mWhN6OfCYO5GjnSb7oyNZGeIA&s=10" alt="Weight Loss 2.0 program" style="width:80px;height:80px;border-radius:10px;float:left;margin-right:1rem;object-fit:cover;">
                 <h4>✅ Weight Loss 2.0 Member Area</h4>
                 <p>Check current pricing and availability on Digistore24.</p>
                 <a href="https://weightlosssoft.com/ds.html#aff=seharkhadija186cafe" class="affiliate-button" rel="sponsored" target="_blank">Buy Now →</a>
@@ -22651,7 +22651,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "nerve-soothe",
+        id: 297,
         title: "Nerve Soothe: Calming the Tingles and Discomfort",
         date: "September 30, 2024",
         category: "Nerve Health",
@@ -22688,7 +22688,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "oradentum",
+        id: 298,
         title: "Oradentum: Oral Health from the Inside Out",
         date: "September 30, 2024",
         category: "Oral Health",
@@ -22722,7 +22722,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "t-max-african-aphrodisiac",
+        id: 299,
         title: "T-Max African Aphrodisiac: Traditional Roots, Modern Formula",
         date: "September 30, 2024",
         category: "Men's Health",
@@ -22756,7 +22756,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "all-day-slimming-tea",
+        id: 300,
         title: "All Day Slimming Tea: A Ritual, Not a Miracle",
         date: "September 30, 2024",
         category: "Weight Management",
@@ -22790,7 +22790,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "pineal-10x",
+        id: 301,
         title: "Pineal 10X: Supporting the Body's Master Gland",
         date: "September 30, 2024",
         category: "Cognitive Health",
@@ -22824,7 +22824,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "fluxactive-unique-14-in-1",
+        id: 302,
         title: "Fluxactive Unique 14-in-1: A Mega Prostate Formula",
         date: "September 30, 2024",
         category: "Men's Health",
@@ -22858,22 +22858,22 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "vita-firm",
+        id: 303,
         title: "Vita Firm: Skin-Support Nutrition for Aging Gracefully",
         date: "September 30, 2024",
         category: "Beauty & Aging",
         readTime: "5 min read",
-        image: "https://cdn.pixabay.com/photo/2018/04/03/22/30/supplements-3288058_1280.jpg",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAVPGWpW-usoBi4xVqThBjR8Lm02MX2RwgCsVSZ1lI9A&s",
         excerpt: "A collagen-and-antioxidant style supplement aimed at skin firmness, elasticity, and hydration from within.",
         content: `
-            <div class="post-featured-image" style="height:300px;background-image:url('https://www.digistore24-app.com/pb/img/merchant_1566151/image/product/L99UBG1G.png');background-size:cover;background-position:center;border-radius:12px;"></div>
+            <div class="post-featured-image" style="height:300px;background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAVPGWpW-usoBi4xVqThBjR8Lm02MX2RwgCsVSZ1lI9A&s');background-size:cover;background-position:center;border-radius:12px;"></div>
             
             <p><em>Disclosure: This post contains affiliate links. If you purchase through them, we may earn a commission at no extra cost to you.</em></p>
             
             <p>Vita Firm targets skin firmness and elasticity through nutritional support rather than topical creams. It's an inside-out approach to aging gracefully.</p>
             
             <div class="affiliate-recommendation">
-                <img src="https://www.digistore24-app.com/pb/img/merchant_1566151/image/product/L99UBG1G.png" alt="Vita Firm supplement" style="width:80px;height:80px;border-radius:10px;float:left;margin-right:1rem;object-fit:cover;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAVPGWpW-usoBi4xVqThBjR8Lm02MX2RwgCsVSZ1lI9A&s" alt="Vita Firm supplement" style="width:80px;height:80px;border-radius:10px;float:left;margin-right:1rem;object-fit:cover;">
                 <h4>✅ Vita Firm</h4>
                 <p>Check current pricing and availability on Digistore24.</p>
                 <a href="https://www.digistore24.com/redir/443930/seharkhadija186cafe/" class="affiliate-button" rel="sponsored" target="_blank">Buy Now →</a>
@@ -22892,7 +22892,7 @@ const posts = [
         author: "The Modern Guide"
     },
     {
-        id: "slin-glucose-disposal",
+        id: 304,
         title: "Slin: Supporting Glucose Disposal and Metabolic Health",
         date: "September 30, 2024",
         category: "Metabolic Health",
